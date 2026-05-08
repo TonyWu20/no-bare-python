@@ -1,0 +1,8 @@
+{
+  "name": "no-bare-python",
+  "description": "Blocks bare python/python3 in Bash calls. Enforces uv run python per CLAUDE.md.",
+  "version": "0.1.0",
+  "author": {
+    "name": "TonyWu20"
+  }
+}
